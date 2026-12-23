@@ -1,0 +1,16 @@
+[
+  {
+    "name": "AI答题(选模型)",
+    "homepage": "http://127.0.0.1:38987",
+    "url": "http://127.0.0.1:38987/search",
+    "method": "post",
+    "type": "GM_xmlhttpRequest",
+    "contentType": "json",
+    "data": {
+      "title": "${title}",
+      "options": "${options}",
+      "type": "${type}"
+    },
+    "handler": "return (res)=> { try { var d = res; if (typeof d === 'string') d = JSON.parse(d); else if (d && typeof d.response === 'string') d = JSON.parse(d.response); else if (d && d.response && typeof d.response === 'object') d = d.response; return (d && d.code === 1) ? [d.question, d.answer, {ai: d.analysis, model: d.model}] : undefined; } catch(e) { return undefined; } }"
+  }
+]

@@ -1,5 +1,8 @@
-__pycache__/
-*.pyc
+node_modules/
 build/
 dist/
-*.spec
+*.log
+log/
+__pycache__/
+crawl_raw.jsonl
+.env

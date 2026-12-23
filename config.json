@@ -1,7 +1,7 @@
 {
   "base_url": "https://discovery-api.intern-ai.org.cn/v1",
-  "api_key": "sk-9b01d8db72f1dc07c141267093c5f39a163d2a902c1f12c0a7859890397bf36b",
-  "model": "deepseek-v4.1-flash-1017",
+  "api_key": "sk-347442074ce72246711b27fd623cc167f664047765b3e8dee7ffcb03851d37e4",
+  "model": "deepseek-v4.1-flash-1214",
   "port": 38987,
-  "max_tokens": 800
+  "max_tokens": 2000
 }
